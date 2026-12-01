@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "agent": "futures_buildup_intelligence",
+  "status": "passed",
+  "data_scope": "EOD FUTIDX/FUTSTK futures buildup only",
+  "trading_date": "2026-11-30",
+  "contracts": [
+    {
+      "symbol": "NIFTY",
+      "instrument_type": "FUTIDX",
+      "source_instrument_code": "IDF",
+      "expiry": "2027-01-25",
+      "close_price": 26287.9,
+      "previous_close": 25853.3,
+      "previous_close_source": "current_report",
+      "price_change": 434.6000000000022,
+      "price_change_percentage": 1.681023312304434,
+      "open_interest": 998075.0,
+      "open_interest_change": 70525.0,
+      "classification": "long_buildup"
+    },
+    {
+      "symbol": "NIFTY",
+      "instrument_type": "FUTIDX",
+      "source_instrument_code": "IDF",
+      "expiry": "2026-12-29",
+      "close_price": 26135.2,
+      "previous_close": 25699.3,
+      "previous_close_source": "current_report",
+      "price_change": 435.90000000000146,
+      "price_change_percentage": 1.6961551481947037,
+      "open_interest": 12280515.0,
+      "open_interest_change": -14430.0,
+      "classification": "short_covering"
+    },
+    {
+      "symbol": "NIFTY",
+      "instrument_type": "FUTIDX",
+      "source_instrument_code": "IDF",
+      "expiry": "2027-02-23",
+      "close_price": 26442.8,
+      "previous_close": 26023.0,
+      "previous_close_source": "current_report",
+      "price_change": 419.7999999999993,
+      "price_change_percentage": 1.6131883333973764,
+      "open_interest": 166790.0,
+      "open_interest_change": 36725.0,
+      "classification": "long_buildup"
+    }
+  ],
+  "underlyings": [
+    {
+      "symbol": "NIFTY",
+      "instrument_type": "FUTIDX",
+      "contracts_included": 3,
+      "median_contract_price_change_percentage": 1.681023312304434,
+      "aggregate_open_interest_change": 92820.0,
+      "classification": "long_buildup"
+    }
+  ],
+  "classification_counts": {
+    "long_buildup": 349,
+    "long_unwinding": 18,
+    "neutral_or_flat": 35,
+    "short_buildup": 128,
+    "short_covering": 139
+  },
+  "source_rows": 37007,
+  "valid_future_contracts": 669,
+  "invalid_future_rows": 0,
+  "ignored_instrument_types": {
+    "IDO": 6831,
+    "STO": 29507
+  },
+  "source_instrument_mapping": {
+    "IDF": "FUTIDX",
+    "STF": "FUTSTK",
+    "FUTIDX": "FUTIDX",
+    "FUTSTK": "FUTSTK"
+  },
+  "method": "Contract classification uses close minus previous close and reported change in open interest. Underlying aggregation sums OI changes across included expiries and uses the median contract price-change percentage.",
+  "limitations": [
+    "This is an end-of-day futures snapshot, not intraday order flow or a live signal.",
+    "FUTIDX and FUTSTK are included; options and other instrument types are excluded.",
+    "Underlying aggregation can combine multiple expiries; inspect contract-level rows for expiry detail.",
+    "A buildup label is descriptive and is not a standalone trade recommendation.",
+    "No prediction accuracy is claimed without historical walk-forward validation."
+  ]
+}
