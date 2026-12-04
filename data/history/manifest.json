@@ -617,7 +617,51 @@
       "first_seen_utc": "2026-12-02T12:33:52.857386+00:00",
       "last_seen_utc": "2026-12-02T12:33:52.857386+00:00",
       "seen_count": 1
+    },
+    {
+      "report": "equity_udiff",
+      "trading_date": "04-Dec-2026",
+      "file_key": "CM-UDIFF-BHAVCOPY-CSV",
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
+      "bytes": 208248,
+      "sha256": "cb12f47b2b9924e993f110fdf6434f67419f4dd9f7d62b0d4ea13a6cf9ec73d5",
+      "first_seen_utc": "2026-12-04T22:05:39.714862+00:00",
+      "last_seen_utc": "2026-12-04T22:05:39.714862+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "fo_udiff",
+      "trading_date": "04-Dec-2026",
+      "file_key": "FO-UDIFF-BHAVCOPY-CSV",
+      "filename": "BhavCopy_NSE_FO_0_0_0_20261204_F_0000.csv.zip",
+      "bytes": 1209798,
+      "sha256": "e2032e4bf577e65cc92a8948ba4c8ebd9a7433d5fc587b5b70f79b088f7f6880",
+      "first_seen_utc": "2026-12-04T22:05:41.751189+00:00",
+      "last_seen_utc": "2026-12-04T22:05:41.751189+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "participant_oi",
+      "trading_date": "04-Dec-2026",
+      "file_key": "FO-PARTICIPANTWISE-OI",
+      "filename": "fao_participant_oi_04122026.csv",
+      "bytes": 976,
+      "sha256": "134273ab62f1352106386ec1b893086c12a4e2d076c241e8236006d2288fa31f",
+      "first_seen_utc": "2026-12-04T22:05:42.070685+00:00",
+      "last_seen_utc": "2026-12-04T22:05:42.070685+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "security_delivery",
+      "trading_date": "04-Dec-2026",
+      "file_key": "CM-BHAVDATA-FULL",
+      "filename": "sec_bhavdata_full_04122026.csv",
+      "bytes": 402491,
+      "sha256": "75c622c34df617c90015b2d641c9cb67e70e299579763c283dc141b6e7d3e0a4",
+      "first_seen_utc": "2026-12-04T22:05:42.518639+00:00",
+      "last_seen_utc": "2026-12-04T22:05:42.518639+00:00",
+      "seen_count": 1
     }
   ],
-  "updated_at_utc": "2026-12-02T12:33:52.857386+00:00"
+  "updated_at_utc": "2026-12-04T22:05:42.518639+00:00"
 }
