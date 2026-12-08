@@ -6933,7 +6933,13 @@
       "target_return_percent": 0.406463
     }
   ],
-  "skipped_pairs": [],
+  "skipped_pairs": [
+    {
+      "signal_date": "2026-11-30",
+      "target_date": "2026-12-07",
+      "reason": "Archived-session gap 7 days exceeds allowed range"
+    }
+  ],
   "limitations": [
     "This is an EOD next-archived-session evaluation of the existing Agent 6 rules, not ML model training or intraday validation.",
     "The target is NIFTY futures, not the NIFTY 50 cash index; same-expiry matching avoids contract-rollover price splicing.",
