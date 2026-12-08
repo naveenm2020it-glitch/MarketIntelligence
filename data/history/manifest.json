@@ -661,7 +661,51 @@
       "first_seen_utc": "2026-12-04T22:05:42.518639+00:00",
       "last_seen_utc": "2026-12-04T22:05:42.518639+00:00",
       "seen_count": 1
+    },
+    {
+      "report": "equity_udiff",
+      "trading_date": "07-Dec-2026",
+      "file_key": "CM-UDIFF-BHAVCOPY-CSV",
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261207_F_0000.csv.zip",
+      "bytes": 210240,
+      "sha256": "22eea73533f3a26eed104781781deada03ac7bbf9dda8b48606767b5589fd869",
+      "first_seen_utc": "2026-12-08T03:41:11.836739+00:00",
+      "last_seen_utc": "2026-12-08T03:41:11.836739+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "fo_udiff",
+      "trading_date": "07-Dec-2026",
+      "file_key": "FO-UDIFF-BHAVCOPY-CSV",
+      "filename": "BhavCopy_NSE_FO_0_0_0_20261207_F_0000.csv.zip",
+      "bytes": 1229126,
+      "sha256": "9c674de47571fc42b412d0f41bb435a1fb7063c2f9e2f7d5d04deeb20ec6ae9c",
+      "first_seen_utc": "2026-12-08T03:41:12.726084+00:00",
+      "last_seen_utc": "2026-12-08T03:41:12.726084+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "participant_oi",
+      "trading_date": "07-Dec-2026",
+      "file_key": "FO-PARTICIPANTWISE-OI",
+      "filename": "fao_participant_oi_07122026.csv",
+      "bytes": 979,
+      "sha256": "52926c54d6254a4ffe83a6c52732db1f6ed08b460116e220240547d0603d4cd8",
+      "first_seen_utc": "2026-12-08T03:41:13.084665+00:00",
+      "last_seen_utc": "2026-12-08T03:41:13.084665+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "security_delivery",
+      "trading_date": "07-Dec-2026",
+      "file_key": "CM-BHAVDATA-FULL",
+      "filename": "sec_bhavdata_full_07122026.csv",
+      "bytes": 405918,
+      "sha256": "df7e0578f5400f946942d9ac6278642b894ec3f17345c2be7123ec9e5c2efa23",
+      "first_seen_utc": "2026-12-08T03:41:14.292743+00:00",
+      "last_seen_utc": "2026-12-08T03:41:14.292743+00:00",
+      "seen_count": 1
     }
   ],
-  "updated_at_utc": "2026-12-04T22:05:42.518639+00:00"
+  "updated_at_utc": "2026-12-08T03:41:14.292743+00:00"
 }
