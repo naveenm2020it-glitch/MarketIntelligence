@@ -890,8 +890,8 @@
       "bytes": 208562,
       "sha256": "6e81fc78cb52d325279e9b60a94e73b168f5961066afadba5b2be2b98e407bed",
       "first_seen_utc": "2026-12-15T11:35:12.059317+00:00",
-      "last_seen_utc": "2026-12-15T11:35:12.059317+00:00",
-      "seen_count": 1
+      "last_seen_utc": "2026-12-16T07:05:10.929772+00:00",
+      "seen_count": 2
     },
     {
       "report": "fo_udiff",
@@ -923,9 +923,31 @@
       "bytes": 404197,
       "sha256": "1b01cef2750ed10bbc9e2a6eb81d141e92a2250af8dfd495eb374913ee6226b0",
       "first_seen_utc": "2026-12-15T11:35:13.964767+00:00",
-      "last_seen_utc": "2026-12-15T11:35:13.964767+00:00",
+      "last_seen_utc": "2026-12-16T07:05:13.146788+00:00",
+      "seen_count": 2
+    },
+    {
+      "report": "fo_udiff",
+      "trading_date": "15-Dec-2026",
+      "file_key": "FO-UDIFF-BHAVCOPY-CSV",
+      "filename": "BhavCopy_NSE_FO_0_0_0_20261215_F_0000.csv.zip",
+      "bytes": 1296997,
+      "sha256": "67ef7ff10987ab2e8f8f5da54f1d36b68543d4ce3fc200b16ef32e411dfc6312",
+      "first_seen_utc": "2026-12-16T07:05:12.474376+00:00",
+      "last_seen_utc": "2026-12-16T07:05:12.474376+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "participant_oi",
+      "trading_date": "15-Dec-2026",
+      "file_key": "FO-PARTICIPANTWISE-OI",
+      "filename": "fao_participant_oi_15122026.csv",
+      "bytes": 978,
+      "sha256": "9d407f17b6cde780451ce4f7c7a1fd7bf7b58c16ce94eb191db18ebfae3cf87a",
+      "first_seen_utc": "2026-12-16T07:05:12.801577+00:00",
+      "last_seen_utc": "2026-12-16T07:05:12.801577+00:00",
       "seen_count": 1
     }
   ],
-  "updated_at_utc": "2026-12-15T11:35:13.964767+00:00"
+  "updated_at_utc": "2026-12-16T07:05:13.146788+00:00"
 }
