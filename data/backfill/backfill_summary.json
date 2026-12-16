@@ -2,58 +2,58 @@
   "source": "NSE public historical archives",
   "mode": "exact_dates",
   "requested_dates": [
-    "2026-12-11"
+    "2026-12-15"
   ],
-  "start_date": "2026-12-11",
-  "end_date": "2026-12-11",
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-15",
   "trading_days_attempted": 1,
   "passed_days": [
-    "2026-12-11"
+    "2026-12-15"
   ],
   "skipped_or_failed_days": [],
   "results": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "reports": {
         "equity_udiff": {
           "report": "equity_udiff",
-          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
-          "bytes": 208955,
-          "saved_as": "data/raw/2026-12-11/equity_udiff/equity_udiff.zip",
-          "sha256": "563078caadcc1ac311e12255c3f67e21085b52fa9ffc6c07c1ccf24722a188f4",
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
+          "bytes": 208562,
+          "saved_as": "data/raw/2026-12-15/equity_udiff/equity_udiff.zip",
+          "sha256": "6e81fc78cb52d325279e9b60a94e73b168f5961066afadba5b2be2b98e407bed",
           "validation": "passed",
           "csv_files": 1,
-          "rows": 3751
+          "rows": 3737
         },
         "fo_udiff": {
           "report": "fo_udiff",
-          "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261211_F_0000.csv.zip",
-          "bytes": 1275360,
-          "saved_as": "data/raw/2026-12-11/fo_udiff/fo_udiff.zip",
-          "sha256": "87714c182541bd0a9298d472f071aa66b060de356932aa2bd943991d8f8390dd",
+          "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261215_F_0000.csv.zip",
+          "bytes": 1296997,
+          "saved_as": "data/raw/2026-12-15/fo_udiff/fo_udiff.zip",
+          "sha256": "67ef7ff10987ab2e8f8f5da54f1d36b68543d4ce3fc200b16ef32e411dfc6312",
           "validation": "passed",
           "csv_files": 1,
-          "rows": 40414
+          "rows": 40911
         },
         "participant_oi": {
           "report": "participant_oi",
-          "url": "https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_11122026.csv",
-          "bytes": 981,
-          "saved_as": "data/raw/2026-12-11/participant_oi/participant_oi.csv",
-          "sha256": "211fc38a1455a859abf3528d67b10dd711072a36302fb51cd76ae98fc63a3518",
+          "url": "https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_15122026.csv",
+          "bytes": 978,
+          "saved_as": "data/raw/2026-12-15/participant_oi/participant_oi.csv",
+          "sha256": "9d407f17b6cde780451ce4f7c7a1fd7bf7b58c16ce94eb191db18ebfae3cf87a",
           "validation": "passed",
           "csv_files": 1,
           "rows": 5
         },
         "security_delivery": {
           "report": "security_delivery",
-          "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122026.csv",
-          "bytes": 404069,
-          "saved_as": "data/raw/2026-12-11/security_delivery/security_delivery.csv",
-          "sha256": "07286aa3e035431223c759efcc405a9f539d307b8eac0f17d1da102cbaf2c69b",
+          "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_15122026.csv",
+          "bytes": 404197,
+          "saved_as": "data/raw/2026-12-15/security_delivery/security_delivery.csv",
+          "sha256": "1b01cef2750ed10bbc9e2a6eb81d141e92a2250af8dfd495eb374913ee6226b0",
           "validation": "passed",
           "csv_files": 1,
-          "rows": 3579
+          "rows": 3578
         }
       },
       "status": "passed"
