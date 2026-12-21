@@ -1079,7 +1079,51 @@
       "first_seen_utc": "2026-12-18T19:07:34.182774+00:00",
       "last_seen_utc": "2026-12-18T19:07:34.182774+00:00",
       "seen_count": 1
+    },
+    {
+      "report": "equity_udiff",
+      "trading_date": "21-Dec-2026",
+      "file_key": "CM-UDIFF-BHAVCOPY-CSV",
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+      "bytes": 209647,
+      "sha256": "3be12fc8a4dfd2d93ea516b9eacde321d5faf8ba93a4a7663e02e63a22027278",
+      "first_seen_utc": "2026-12-21T22:10:32.694497+00:00",
+      "last_seen_utc": "2026-12-21T22:10:32.694497+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "fo_udiff",
+      "trading_date": "21-Dec-2026",
+      "file_key": "FO-UDIFF-BHAVCOPY-CSV",
+      "filename": "BhavCopy_NSE_FO_0_0_0_20261221_F_0000.csv.zip",
+      "bytes": 1392772,
+      "sha256": "01d251f2a6f51620c6deae56d1ce4a41bdbf5bfa3edf49b34550596268e1c30f",
+      "first_seen_utc": "2026-12-21T22:10:33.715094+00:00",
+      "last_seen_utc": "2026-12-21T22:10:33.715094+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "participant_oi",
+      "trading_date": "21-Dec-2026",
+      "file_key": "FO-PARTICIPANTWISE-OI",
+      "filename": "fao_participant_oi_21122026.csv",
+      "bytes": 975,
+      "sha256": "5f446939598117ad37113c4a00a1f10b9963c710be88d14c7cbad22feec29ff9",
+      "first_seen_utc": "2026-12-21T22:10:34.059182+00:00",
+      "last_seen_utc": "2026-12-21T22:10:34.059182+00:00",
+      "seen_count": 1
+    },
+    {
+      "report": "security_delivery",
+      "trading_date": "21-Dec-2026",
+      "file_key": "CM-BHAVDATA-FULL",
+      "filename": "sec_bhavdata_full_21122026.csv",
+      "bytes": 406269,
+      "sha256": "ec79298c20d731f7a690023c1e354728c4064ee862455564b78703262e76fdae",
+      "first_seen_utc": "2026-12-21T22:10:34.713499+00:00",
+      "last_seen_utc": "2026-12-21T22:10:34.713499+00:00",
+      "seen_count": 1
     }
   ],
-  "updated_at_utc": "2026-12-18T19:07:34.182774+00:00"
+  "updated_at_utc": "2026-12-21T22:10:34.713499+00:00"
 }
