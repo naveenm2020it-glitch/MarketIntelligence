@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "agent": "participant_oi_intelligence",
+  "status": "passed",
+  "data_scope": "EOD participant positioning only",
+  "trading_date": "2026-12-21",
+  "comparison_date": "2026-12-18",
+  "participants": {
+    "CLIENT": {
+      "future_index_long": 183229.0,
+      "future_index_short": 71151.0,
+      "future_stock_long": 3416299.0,
+      "future_stock_short": 294819.0,
+      "option_index_call_long": 4999810.0,
+      "option_index_put_long": 3113689.0,
+      "option_index_call_short": 4721636.0,
+      "option_index_put_short": 3613097.0,
+      "total_long_contracts": 15521218.0,
+      "total_short_contracts": 11194202.0,
+      "index_futures_net_long": 112078.0,
+      "index_options_directional_net": 777582.0,
+      "futures_bias": "net_long",
+      "options_bias": "net_long"
+    },
+    "DII": {
+      "future_index_long": 42095.0,
+      "future_index_short": 28926.0,
+      "future_stock_long": 371554.0,
+      "future_stock_short": 4514869.0,
+      "option_index_call_long": 8699.0,
+      "option_index_put_long": 51434.0,
+      "option_index_call_short": 2188.0,
+      "option_index_put_short": 1274.0,
+      "total_long_contracts": 555070.0,
+      "total_short_contracts": 5121111.0,
+      "index_futures_net_long": 13169.0,
+      "index_options_directional_net": -43649.0,
+      "futures_bias": "net_long",
+      "options_bias": "net_short"
+    },
+    "FII": {
+      "future_index_long": 45190.0,
+      "future_index_short": 145279.0,
+      "future_stock_long": 3483973.0,
+      "future_stock_short": 2781522.0,
+      "option_index_call_long": 741505.0,
+      "option_index_put_long": 906571.0,
+      "option_index_call_short": 963839.0,
+      "option_index_put_short": 612605.0,
+      "total_long_contracts": 5849459.0,
+      "total_short_contracts": 5305948.0,
+      "index_futures_net_long": -100089.0,
+      "index_options_directional_net": -516300.0,
+      "futures_bias": "net_short",
+      "options_bias": "net_short"
+    },
+    "PRO": {
+      "future_index_long": 27227.0,
+      "future_index_short": 52385.0,
+      "future_stock_long": 851727.0,
+      "future_stock_short": 532343.0,
+      "option_index_call_long": 1458374.0,
+      "option_index_put_long": 1019072.0,
+      "option_index_call_short": 1520725.0,
+      "option_index_put_short": 863790.0,
+      "total_long_contracts": 5639949.0,
+      "total_short_contracts": 5944435.0,
+      "index_futures_net_long": -25158.0,
+      "index_options_directional_net": -217633.0,
+      "futures_bias": "net_short",
+      "options_bias": "net_short"
+    }
+  },
+  "participant_changes_vs_previous_day": {
+    "CLIENT": {
+      "index_futures_net_long": 13440.0,
+      "index_options_directional_net": 375862.0
+    },
+    "DII": {
+      "index_futures_net_long": -3829.0,
+      "index_options_directional_net": 1879.0
+    },
+    "FII": {
+      "index_futures_net_long": -5144.0,
+      "index_options_directional_net": -174061.0
+    },
+    "PRO": {
+      "index_futures_net_long": -4467.0,
+      "index_options_directional_net": -203681.0
+    }
+  },
+  "overall_assessment": {
+    "classification": "mixed_participant_positioning",
+    "participant_bias": {
+      "CLIENT": "bullish",
+      "DII": "mixed",
+      "FII": "bearish",
+      "PRO": "bearish"
+    },
+    "method": "Classifies each participant group from its own index-futures and directional index-options net positions; reports consensus only when all available groups agree. Participant totals are not added because counterpart positions offset."
+  },
+  "unrecognized_rows": [
+    "TOTAL"
+  ],
+  "limitations": [
+    "Participant OI is an end-of-day snapshot, not intraday order flow.",
+    "Net positioning is descriptive and is not a standalone trading signal.",
+    "Missing source columns remain unavailable; they are not estimated.",
+    "No prediction accuracy is claimed without separate historical walk-forward validation."
+  ]
+}

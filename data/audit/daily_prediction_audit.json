@@ -2,7 +2,7 @@
   "schema_version": 1,
   "agent": "daily_prediction_audit",
   "source": "Agent 7 persisted chronological NSE EOD evidence",
-  "generated_at_utc": "2026-12-21T22:11:20.340533+00:00",
+  "generated_at_utc": "2026-12-23T20:04:30.898644+00:00",
   "validation_status": "passed",
   "validation_type": "chronological_next_archived_session_out_of_sample",
   "target_definition": {
@@ -13,16 +13,16 @@
     "contract_rollover": "Only the nearest expiry common to both dates is compared; no cross-expiry splice.",
     "not_cash_index": true
   },
-  "records_count": 511,
-  "settled_count": 509,
+  "records_count": 512,
+  "settled_count": 510,
   "pending_count": 2,
   "agent6_metrics_all_settled": {
-    "samples": 509,
-    "accuracy": 0.4224,
-    "balanced_accuracy": 0.3276,
-    "macro_f1": 0.325,
-    "directional_target_samples": 457,
-    "directional_accuracy": 0.4639,
+    "samples": 510,
+    "accuracy": 0.4216,
+    "balanced_accuracy": 0.3269,
+    "macro_f1": 0.3244,
+    "directional_target_samples": 458,
+    "directional_accuracy": 0.4629,
     "confusion_matrix_actual_rows_predicted_columns": {
       "bullish": {
         "bullish": 92,
@@ -32,7 +32,7 @@
       "bearish": {
         "bullish": 101,
         "bearish": 120,
-        "neutral": 14
+        "neutral": 15
       },
       "neutral": {
         "bullish": 23,
@@ -48,30 +48,30 @@
         "f1": 0.4201
       },
       "bearish": {
-        "support": 235,
+        "support": 236,
         "precision": 0.4494,
-        "recall": 0.5106,
-        "f1": 0.4781
+        "recall": 0.5085,
+        "f1": 0.4771
       },
       "neutral": {
         "support": 52,
-        "precision": 0.1154,
+        "precision": 0.1111,
         "recall": 0.0577,
-        "f1": 0.0769
+        "f1": 0.0759
       }
     },
     "by_agent6_confidence_grade": {}
   },
   "matched_comparison": {
-    "samples": 508,
+    "samples": 509,
     "same_rows_for_both_methods": true,
     "agent6": {
-      "samples": 508,
-      "accuracy": 0.4213,
-      "balanced_accuracy": 0.3269,
-      "macro_f1": 0.3243,
-      "directional_target_samples": 456,
-      "directional_accuracy": 0.4627,
+      "samples": 509,
+      "accuracy": 0.4204,
+      "balanced_accuracy": 0.3262,
+      "macro_f1": 0.3237,
+      "directional_target_samples": 457,
+      "directional_accuracy": 0.4617,
       "confusion_matrix_actual_rows_predicted_columns": {
         "bullish": {
           "bullish": 92,
@@ -81,7 +81,7 @@
         "bearish": {
           "bullish": 101,
           "bearish": 119,
-          "neutral": 14
+          "neutral": 15
         },
         "neutral": {
           "bullish": 23,
@@ -97,27 +97,27 @@
           "f1": 0.4201
         },
         "bearish": {
-          "support": 234,
+          "support": 235,
           "precision": 0.4474,
-          "recall": 0.5085,
-          "f1": 0.476
+          "recall": 0.5064,
+          "f1": 0.475
         },
         "neutral": {
           "support": 52,
-          "precision": 0.1154,
+          "precision": 0.1111,
           "recall": 0.0577,
-          "f1": 0.0769
+          "f1": 0.0759
         }
       },
       "by_agent6_confidence_grade": {}
     },
     "persistence_baseline": {
-      "samples": 508,
-      "accuracy": 0.4055,
-      "balanced_accuracy": 0.3307,
-      "macro_f1": 0.3307,
-      "directional_target_samples": 456,
-      "directional_accuracy": 0.4386,
+      "samples": 509,
+      "accuracy": 0.4047,
+      "balanced_accuracy": 0.33,
+      "macro_f1": 0.33,
+      "directional_target_samples": 457,
+      "directional_accuracy": 0.4376,
       "confusion_matrix_actual_rows_predicted_columns": {
         "bullish": {
           "bullish": 95,
@@ -125,7 +125,7 @@
           "neutral": 19
         },
         "bearish": {
-          "bullish": 102,
+          "bullish": 103,
           "bearish": 105,
           "neutral": 27
         },
@@ -138,15 +138,15 @@
       "per_class": {
         "bullish": {
           "support": 222,
-          "precision": 0.4299,
+          "precision": 0.4279,
           "recall": 0.4279,
-          "f1": 0.4289
+          "f1": 0.4279
         },
         "bearish": {
-          "support": 234,
+          "support": 235,
           "precision": 0.4468,
-          "recall": 0.4487,
-          "f1": 0.4478
+          "recall": 0.4468,
+          "f1": 0.4468
         },
         "neutral": {
           "support": 52,
@@ -8831,20 +8831,37 @@
     },
     {
       "signal_date": "2026-12-18",
+      "target_date": "2026-12-22",
+      "audit_status": "settled",
+      "prediction": "neutral",
+      "actual": "bearish",
+      "result": "incorrect",
+      "baseline_prediction": "bullish",
+      "baseline_result": "incorrect",
+      "target_return_percent": -1.243944,
+      "nifty_futidx_expiry": "2026-12-29",
+      "signal_day_close": 25821.1,
+      "target_day_close": 25499.9,
+      "calendar_gap_days": 4,
+      "agent6_confidence": "low",
+      "agent6_confidence_score": 10
+    },
+    {
+      "signal_date": "2026-12-22",
       "target_date": null,
       "audit_status": "pending",
-      "prediction": "neutral",
+      "prediction": "bearish",
       "actual": null,
       "result": "pending",
       "baseline_prediction": null,
       "baseline_result": null,
       "target_return_percent": null,
       "nifty_futidx_expiry": "2026-12-29",
-      "signal_day_close": 25821.1,
+      "signal_day_close": 25499.9,
       "target_day_close": null,
       "calendar_gap_days": null,
-      "agent6_confidence": "low",
-      "agent6_confidence_score": 10
+      "agent6_confidence": "high",
+      "agent6_confidence_score": 70
     }
   ],
   "limitations": [
