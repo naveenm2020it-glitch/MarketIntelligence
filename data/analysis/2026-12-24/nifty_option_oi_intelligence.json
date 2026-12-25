@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "agent": "nifty_option_oi_intelligence",
+  "status": "passed",
+  "data_scope": "NIFTY options EOD OI by expiry and strike",
+  "trading_date": "2026-12-24",
+  "valid_expiries": 18,
+  "expiries": [
+    {
+      "expiry": "2026-12-29",
+      "strike_count": 191,
+      "total_call_oi": 252748800.0,
+      "total_put_oi": 162543150.0,
+      "put_call_oi_ratio": 0.6431015696216955,
+      "max_pain": 25400.0,
+      "support_levels": [
+        {
+          "strike": 25000.0,
+          "put_oi": 10757965.0,
+          "put_change_oi": 982470.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 26000.0,
+          "call_oi": 19743565.0,
+          "call_change_oi": 2646390.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-01-05",
+      "strike_count": 81,
+      "total_call_oi": 24506950.0,
+      "total_put_oi": 19719570.0,
+      "put_call_oi_ratio": 0.8046521496963106,
+      "max_pain": 25500.0,
+      "support_levels": [
+        {
+          "strike": 25500.0,
+          "put_oi": 2074280.0,
+          "put_change_oi": 1140750.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 25500.0,
+          "call_oi": 2636920.0,
+          "call_change_oi": 1553825.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-01-12",
+      "strike_count": 81,
+      "total_call_oi": 3723265.0,
+      "total_put_oi": 2599740.0,
+      "put_call_oi_ratio": 0.6982419999650844,
+      "max_pain": 25500.0,
+      "support_levels": [
+        {
+          "strike": 25500.0,
+          "put_oi": 399035.0,
+          "put_change_oi": 267085.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 26500.0,
+          "call_oi": 448955.0,
+          "call_change_oi": 128700.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-01-19",
+      "strike_count": 80,
+      "total_call_oi": 490685.0,
+      "total_put_oi": 358605.0,
+      "put_call_oi_ratio": 0.7308252748708438,
+      "max_pain": 25400.0,
+      "support_levels": [
+        {
+          "strike": 24500.0,
+          "put_oi": 82875.0,
+          "put_change_oi": 41795.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 26000.0,
+          "call_oi": 82485.0,
+          "call_change_oi": 58240.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike_count": 156,
+      "total_call_oi": 34122530.0,
+      "total_put_oi": 37223225.0,
+      "put_call_oi_ratio": 1.0908694343590584,
+      "max_pain": 25500.0,
+      "support_levels": [
+        {
+          "strike": 25500.0,
+          "put_oi": 5460910.0,
+          "put_change_oi": 2628145.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 26000.0,
+          "call_oi": 4847765.0,
+          "call_change_oi": 1150760.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-02-02",
+      "strike_count": 73,
+      "total_call_oi": 56810.0,
+      "total_put_oi": 59150.0,
+      "put_call_oi_ratio": 1.0411899313501145,
+      "max_pain": 25500.0,
+      "support_levels": [
+        {
+          "strike": 24000.0,
+          "put_oi": 21125.0,
+          "put_change_oi": 4485.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 26000.0,
+          "call_oi": 18330.0,
+          "call_change_oi": 16640.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike_count": 103,
+      "total_call_oi": 5248165.0,
+      "total_put_oi": 6081920.0,
+      "put_call_oi_ratio": 1.1588660036412728,
+      "max_pain": 26000.0,
+      "support_levels": [
+        {
+          "strike": 24000.0,
+          "put_oi": 1080235.0,
+          "put_change_oi": 132860.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 27000.0,
+          "call_oi": 1122160.0,
+          "call_change_oi": 132925.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-03-30",
+      "strike_count": 13,
+      "total_call_oi": 8941270.0,
+      "total_put_oi": 12484615.0,
+      "put_call_oi_ratio": 1.3962910190610507,
+      "max_pain": 25500.0,
+      "support_levels": [
+        {
+          "strike": 24000.0,
+          "put_oi": 2649140.0,
+          "put_change_oi": 139880.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 27000.0,
+          "call_oi": 2245035.0,
+          "call_change_oi": 49075.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-06-29",
+      "strike_count": 14,
+      "total_call_oi": 3003355.0,
+      "total_put_oi": 2831280.0,
+      "put_call_oi_ratio": 0.9427057407465984,
+      "max_pain": 25500.0,
+      "support_levels": [
+        {
+          "strike": 24000.0,
+          "put_oi": 582790.0,
+          "put_change_oi": 26585.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 27000.0,
+          "call_oi": 631475.0,
+          "call_change_oi": -18265.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-09-28",
+      "strike_count": 13,
+      "total_call_oi": 16575.0,
+      "total_put_oi": 7020.0,
+      "put_call_oi_ratio": 0.4235294117647059,
+      "max_pain": 24000.0,
+      "support_levels": [
+        {
+          "strike": 24000.0,
+          "put_oi": 4550.0,
+          "put_change_oi": -65.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 30000.0,
+          "call_oi": 15730.0,
+          "call_change_oi": 260.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2027-12-28",
+      "strike_count": 20,
+      "total_call_oi": 1844590.0,
+      "total_put_oi": 3200315.0,
+      "put_call_oi_ratio": 1.7349736255753312,
+      "max_pain": 26000.0,
+      "support_levels": [
+        {
+          "strike": 25000.0,
+          "put_oi": 693410.0,
+          "put_change_oi": 7865.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 30000.0,
+          "call_oi": 384085.0,
+          "call_change_oi": 11310.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2028-06-27",
+      "strike_count": 14,
+      "total_call_oi": 260.0,
+      "total_put_oi": 9490.0,
+      "put_call_oi_ratio": 36.5,
+      "max_pain": null,
+      "support_levels": [
+        {
+          "strike": 22000.0,
+          "put_oi": 8580.0,
+          "put_change_oi": 65.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 27000.0,
+          "call_oi": 260.0,
+          "call_change_oi": 0.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2028-12-26",
+      "strike_count": 19,
+      "total_call_oi": 69600.0,
+      "total_put_oi": 85995.0,
+      "put_call_oi_ratio": 1.2355603448275863,
+      "max_pain": 27000.0,
+      "support_levels": [
+        {
+          "strike": 27000.0,
+          "put_oi": 23890.0,
+          "put_change_oi": 0.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 30000.0,
+          "call_oi": 35530.0,
+          "call_change_oi": 0.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2029-06-26",
+      "strike_count": 14,
+      "total_call_oi": 0.0,
+      "total_put_oi": 1195.0,
+      "put_call_oi_ratio": null,
+      "max_pain": null,
+      "support_levels": [
+        {
+          "strike": 26000.0,
+          "put_oi": 975.0,
+          "put_change_oi": 0.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 15000.0,
+          "call_oi": 0.0,
+          "call_change_oi": 0.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2029-12-24",
+      "strike_count": 16,
+      "total_call_oi": 18350.0,
+      "total_put_oi": 22220.0,
+      "put_call_oi_ratio": 1.2108991825613078,
+      "max_pain": 30000.0,
+      "support_levels": [
+        {
+          "strike": 30000.0,
+          "put_oi": 6955.0,
+          "put_change_oi": -195.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 30000.0,
+          "call_oi": 16855.0,
+          "call_change_oi": -65.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2030-06-25",
+      "strike_count": 13,
+      "total_call_oi": 0.0,
+      "total_put_oi": 325.0,
+      "put_call_oi_ratio": null,
+      "max_pain": null,
+      "support_levels": [
+        {
+          "strike": 21000.0,
+          "put_oi": 325.0,
+          "put_change_oi": 0.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 15000.0,
+          "call_oi": 0.0,
+          "call_change_oi": 0.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2030-12-31",
+      "strike_count": 13,
+      "total_call_oi": 715.0,
+      "total_put_oi": 2990.0,
+      "put_call_oi_ratio": 4.181818181818182,
+      "max_pain": 30000.0,
+      "support_levels": [
+        {
+          "strike": 21000.0,
+          "put_oi": 910.0,
+          "put_change_oi": 0.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 30000.0,
+          "call_oi": 715.0,
+          "call_change_oi": 0.0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "expiry": "2031-06-24",
+      "strike_count": 13,
+      "total_call_oi": 0.0,
+      "total_put_oi": 65.0,
+      "put_call_oi_ratio": null,
+      "max_pain": null,
+      "support_levels": [
+        {
+          "strike": 24000.0,
+          "put_oi": 65.0,
+          "put_change_oi": 0.0,
+          "rank": 1
+        }
+      ],
+      "resistance_levels": [
+        {
+          "strike": 15000.0,
+          "call_oi": 0.0,
+          "call_change_oi": 0.0,
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
