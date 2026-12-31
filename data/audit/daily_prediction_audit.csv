@@ -514,4 +514,5 @@
 2026-12-23,2026-12-24,settled,bearish,bearish,correct,neutral,incorrect,-0.754445,2026-12-29,25502.2,25309.8,1,moderate,40
 2026-12-24,2026-12-28,settled,bearish,bullish,incorrect,bearish,incorrect,0.233111,2026-12-29,25309.8,25368.8,4,high,70
 2026-12-28,2026-12-29,settled,neutral,bearish,incorrect,bullish,incorrect,-0.787187,2026-12-29,25368.8,25169.1,1,low,10
-2026-12-29,,pending,bearish,,pending,,,,2026-12-29,25169.1,,,high,70
+2026-12-29,2026-12-30,settled,bearish,bearish,correct,bearish,correct,-0.610126,2027-01-25,25404.6,25249.6,1,high,70
+2026-12-30,,pending,bearish,,pending,,,,2027-01-25,25249.6,,,high,70
